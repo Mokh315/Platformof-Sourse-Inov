@@ -1,0 +1,22 @@
+{
+  "name": "qu-innovation-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "منصة إدارة وتسيير أعمال لجنة ريادة الأعمال والابتكار — كلية العلوم، جامعة القصيم",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
